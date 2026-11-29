@@ -253,5 +253,53 @@
                 ]
             }
         ]
+    },
+    {
+        "id":"fishy_med_jelly_40",
+        "message":"They live in cracks in rocks and in rocky caves. You can find those southwest of Gison's house near the northern shore of Lake Sutdover.",
+        "replies":[
+            {
+                "text":"I have those scales.",
+                "nextPhraseID":"fishy_med_has_three_lithic_scales",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"lithic_scale",
+                        "value":3
+                    }
+                ]
+            },
+            {
+                "text":"Okay. I will be back with those scales.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"lithic_scale",
+                        "value":3,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Who is Gison? Where is Lake Sutdover?",
+                "nextPhraseID":"fishy_med_jelly_50",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"gison_soup",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"something_fishy_in_the_medicine",
+                "value":115
+            }
+        ]
     }
 ]
